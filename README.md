@@ -3,9 +3,10 @@
 <!-- RABBITSAY START -->
 
 ```
- ____________________________________
-< If I can pay the bills, I'm happy. >
- ------------------------------------
+ ____________________________________________
+/ Be the silent watcher of your thoughts and \
+\ behavior. You are beneath the thinker.     /
+ --------------------------------------------
     \
      \
       (\_/)
