@@ -3,10 +3,12 @@
 <!-- RABBITSAY START -->
 
 ```
- ____________________________________________
-/ Be the silent watcher of your thoughts and \
-\ behavior. You are beneath the thinker.     /
- --------------------------------------------
+ ________________________________________
+/ Move out of your comfort zone. You can \
+| only grow if you are willing to feel   |
+| awkward and uncomfortable when you try |
+\ something new.                         /
+ ----------------------------------------
     \
      \
       (\_/)
