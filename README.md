@@ -3,10 +3,11 @@
 <!-- RABBITSAY START -->
 
 ```
- ________________________________________
-/ It's better to stand by someone's side \
-\ than by yourself.                      /
- ----------------------------------------
+ _______________________________________
+/ There is always room in your life for \
+| thinking bigger, pushing limits and   |
+\ imagining the impossible.             /
+ ---------------------------------------
     \
      \
       (\_/)
